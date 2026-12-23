@@ -1,0 +1,308 @@
+/* ========================================
+   Reset
+======================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* ========================================
+   Body
+======================================== */
+
+body {
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 30px 0;
+
+    background: #101827;
+    color: #ffffff;
+
+    font-family: Arial, sans-serif;
+}
+
+
+/* ========================================
+   Container
+======================================== */
+
+.container {
+    width: 90%;
+    max-width: 480px;
+
+    text-align: center;
+}
+
+
+/* ========================================
+   Header
+======================================== */
+
+header {
+    margin-bottom: 35px;
+}
+
+header h1 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #9ca3af;
+    font-size: 14px;
+}
+
+
+/* ========================================
+   Calculator
+======================================== */
+
+.calculator {
+    padding: 30px;
+
+    background: #1e293b;
+
+    border: 1px solid #334155;
+    border-radius: 16px;
+}
+
+
+/* ========================================
+   Input Fields
+======================================== */
+
+.field {
+    text-align: left;
+    margin-bottom: 25px;
+}
+
+.field label {
+    display: block;
+
+    margin-bottom: 10px;
+
+    color: #e2e8f0;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.input-row {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+input {
+    min-width: 0;
+    width: 100%;
+    height: 42px;
+
+    padding: 8px 10px;
+
+    background: #111c2e;
+    color: #ffffff;
+
+    border: 1px solid #334155;
+    border-radius: 7px;
+
+    font-size: 13px;
+    color-scheme: dark;
+}
+
+input:focus {
+    outline: none;
+    border-color: #3b82f6;
+}
+
+.hint {
+    margin-top: 8px;
+
+    color: #64748b;
+    font-size: 11px;
+}
+
+
+/* ========================================
+   Buttons
+======================================== */
+
+button {
+    border: none;
+    border-radius: 8px;
+
+    background: #3b82f6;
+    color: #ffffff;
+
+    font-size: 14px;
+    cursor: pointer;
+
+    transition: background 0.2s;
+}
+
+button:hover {
+    background: #2563eb;
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.secondary-button {
+    flex-shrink: 0;
+
+    height: 42px;
+    padding: 0 12px;
+
+    background: #334155;
+
+    font-size: 12px;
+}
+
+.secondary-button:hover {
+    background: #475569;
+}
+
+#refreshButton {
+    width: 100%;
+    padding: 13px;
+}
+
+
+/* ========================================
+   Sunrise Information
+======================================== */
+
+.sunrise-info {
+    padding: 20px;
+
+    margin-bottom: 20px;
+
+    background: #111c2e;
+    border-radius: 12px;
+}
+
+.sunrise-info span {
+    display: block;
+
+    margin-bottom: 10px;
+
+    color: #94a3b8;
+    font-size: 13px;
+}
+
+.sunrise-info strong {
+    display: block;
+
+    font-size: 25px;
+    color: #fbbf24;
+}
+
+.sunrise-info small {
+    display: block;
+
+    margin-top: 8px;
+
+    color: #64748b;
+    font-size: 11px;
+}
+
+
+/* ========================================
+   Result
+======================================== */
+
+.result {
+    padding: 25px 10px;
+
+    margin-bottom: 20px;
+
+    background: #111c2e;
+    border-radius: 12px;
+}
+
+.result span {
+    display: block;
+
+    margin-bottom: 10px;
+
+    color: #94a3b8;
+    font-size: 13px;
+}
+
+.result strong {
+    display: block;
+
+    font-size: 42px;
+    font-weight: bold;
+
+    color: #60a5fa;
+}
+
+.result p {
+    margin-top: 12px;
+
+    color: #94a3b8;
+    font-size: 13px;
+}
+
+
+/* ========================================
+   Status
+======================================== */
+
+#status {
+    margin-top: 15px;
+
+    color: #94a3b8;
+    font-size: 12px;
+}
+
+
+/* ========================================
+   Footer
+======================================== */
+
+footer {
+    margin-top: 25px;
+
+    color: #64748b;
+    font-size: 12px;
+}
+
+footer a {
+    color: #60a5fa;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+
+/* ========================================
+   Mobile
+======================================== */
+
+@media (max-width: 400px) {
+
+    .calculator {
+        padding: 20px;
+    }
+
+    .result strong {
+        font-size: 34px;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+
+}

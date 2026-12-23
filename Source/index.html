@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Minecraft Sunrise Calculator</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <main class="container">
+
+        <header>
+            <h1>마인크래프트 해돋이 계산기</h1>
+            <p>Minecraft Sunrise Calculator</p>
+        </header>
+
+        <section class="calculator">
+
+            <!-- Current Date & Time -->
+
+            <div class="field">
+
+                <label for="currentDateTime">
+                    현재 날짜 및 시간
+                </label>
+
+                <div class="input-row">
+
+                    <input
+                        type="datetime-local"
+                        id="currentDateTime"
+                        step="1"
+                    >
+
+                    <button
+                        id="nowButton"
+                        class="secondary-button"
+                        type="button"
+                    >
+                        ⟳
+                    </button>
+
+                </div>
+
+                <p class="hint">
+                    실제 현재 시각이 기본값입니다. 직접 변경할 수 있습니다.
+                </p>
+
+            </div>
+
+
+            <!-- Sunrise Date -->
+
+            <div class="field">
+
+                <label for="sunriseDate">
+                    해돋이 날짜
+                </label>
+
+                <div class="input-row">
+
+                    <input
+                        type="date"
+                        id="sunriseDate"
+                    >
+
+                    <button
+                        id="nextSunriseButton"
+                        class="secondary-button"
+                        type="button"
+                    >
+                        ⟳
+                    </button>
+
+                </div>
+
+                <p class="hint">
+                    가장 가까운 다음 해돋이 날짜가 기본값입니다.
+                </p>
+
+            </div>
+
+
+            <!-- Sunrise Information -->
+
+            <div class="sunrise-info">
+
+                <span>선택한 날짜의 해돋이</span>
+
+                <strong id="sunriseTime">
+                    --:--:--
+                </strong>
+
+                <small id="timeZone">
+                    Asia/Seoul
+                </small>
+
+            </div>
+
+
+            <!-- Result -->
+
+            <div class="result">
+
+                <span>설정 틱</span>
+
+                <strong id="settingTick">
+                    --------
+                </strong>
+
+                <p id="remainingTime">
+                    해돋이 정보를 불러오는 중...
+                </p>
+
+            </div>
+
+
+            <!-- Refresh -->
+
+            <button
+                id="refreshButton"
+                type="button"
+            >
+                해돋이 정보 새로고침
+            </button>
+
+            <p id="status" role="status"></p>
+
+        </section>
+
+
+        <footer>
+
+            Sun data by
+
+            <a
+                href="https://sunrise-sunset.org"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                Sunrise-Sunset.org
+            </a>
+
+        </footer>
+
+    </main>
+
+</body>
+</html>
